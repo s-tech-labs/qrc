@@ -1,0 +1,20 @@
+{
+  "name": "qrc",
+  "version": "0.1.1",
+  "module": "qrc.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "build": "bun build ./qrc.ts --target=bun --outfile=dist/qrc"
+  },
+  "dependencies": {
+    "qrcode": "1.5.4"
+  },
+  "devDependencies": {
+    "@types/bun": "1.4.5",
+    "@types/qrcode": "1.5.6",
+    "typescript": "7.0.2"
+  }
+}
